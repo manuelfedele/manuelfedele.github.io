@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 680 380" role="img" aria-labelledby="rch-title rch-desc" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<title id="rch-title">Modelled attacker cost multiplier versus decoy share of the discoverable surface</title>
+<desc id="rch-desc">Moderate scenario, no prompt caching, all other parameters fixed. Attacker cost per real finding as a multiple of the baseline, by decoy share: 0%: 1.0×; 10%: 2.9×; 20%: 3.3×; 30%: 4.8×; 40%: 6.0×; 50%: 7.9×; 60%: 10.6×; 70%: 15.3×.</desc>
+<rect width="680" height="380" rx="8" fill="#1e293b"/>
+<text x="64" y="28" fill="#efefef" font-size="15" font-weight="600">Attacker cost per real finding vs baseline (modelled)</text>
+<text x="64" y="46" fill="#a3a3a3" font-size="12">Moderate scenario, no prompt caching; only the decoy share varies</text>
+<line x1="64" y1="316.0" x2="560" y2="316.0" stroke="#64748b" stroke-width="1"/>
+<text x="56" y="320.0" fill="#a3a3a3" font-size="12" text-anchor="end" style="font-variant-numeric: tabular-nums">0×</text>
+<line x1="64" y1="253.0" x2="560" y2="253.0" stroke="#334155" stroke-width="1"/>
+<text x="56" y="257.0" fill="#a3a3a3" font-size="12" text-anchor="end" style="font-variant-numeric: tabular-nums">5×</text>
+<line x1="64" y1="190.0" x2="560" y2="190.0" stroke="#334155" stroke-width="1"/>
+<text x="56" y="194.0" fill="#a3a3a3" font-size="12" text-anchor="end" style="font-variant-numeric: tabular-nums">10×</text>
+<line x1="64" y1="127.0" x2="560" y2="127.0" stroke="#334155" stroke-width="1"/>
+<text x="56" y="131.0" fill="#a3a3a3" font-size="12" text-anchor="end" style="font-variant-numeric: tabular-nums">15×</text>
+<line x1="64" y1="64.0" x2="560" y2="64.0" stroke="#334155" stroke-width="1"/>
+<text x="56" y="68.0" fill="#a3a3a3" font-size="12" text-anchor="end" style="font-variant-numeric: tabular-nums">20×</text>
+<text x="64.0" y="336" fill="#a3a3a3" font-size="12" text-anchor="middle">0%</text>
+<text x="134.9" y="336" fill="#a3a3a3" font-size="12" text-anchor="middle">10%</text>
+<text x="205.7" y="336" fill="#a3a3a3" font-size="12" text-anchor="middle">20%</text>
+<text x="276.6" y="336" fill="#a3a3a3" font-size="12" text-anchor="middle">30%</text>
+<text x="347.4" y="336" fill="#a3a3a3" font-size="12" text-anchor="middle">40%</text>
+<text x="418.3" y="336" fill="#a3a3a3" font-size="12" text-anchor="middle">50%</text>
+<text x="489.1" y="336" fill="#a3a3a3" font-size="12" text-anchor="middle">60%</text>
+<text x="560.0" y="336" fill="#a3a3a3" font-size="12" text-anchor="middle">70%</text>
+<text x="312.0" y="364" fill="#a3a3a3" font-size="12" text-anchor="middle">Decoy share of the discoverable surface</text>
+<line x1="347.4" y1="64" x2="347.4" y2="316" stroke="#a3a3a3" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="341.4" y="76" fill="#a3a3a3" font-size="12" text-anchor="end">moderate scenario: 6.0×</text>
+<polyline points="64.0,303.4 99.4,289.5 134.9,280.1 170.3,275.3 205.7,274.1 241.1,266.9 276.6,255.1 312.0,253.3 347.4,240.4 382.9,232.3 418.3,216.3 453.7,200.8 489.1,182.5 524.6,157.0 560.0,123.8" fill="none" stroke="#338ced" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="347.4" cy="240.4" r="4" fill="#338ced" stroke="#1e293b" stroke-width="2"/>
+<circle cx="560.0" cy="123.8" r="4" fill="#338ced" stroke="#1e293b" stroke-width="2"/>
+<text x="572.0" y="127.8" fill="#efefef" font-size="12">15.3× at 70%</text>
+</svg>
